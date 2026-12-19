@@ -31,6 +31,8 @@
     и `.content__list-container` (у них `position: relative`).
 - HTML-разметка и имена классов взяты из заготовки без изменений.
 
+[Открыть сайт](https://redya05.github.io/posmotri-v-okno-ad/)
+
 ## Запуск
 
 Откройте `index.html` через локальный сервер (ES-модули и запросы к API не
